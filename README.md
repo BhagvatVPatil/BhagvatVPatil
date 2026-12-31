@@ -1,6 +1,5 @@
 - 👋 Hi, I’m @BhagvatVPatil
-- 👀 I’m currently looking for Frontend developer position.
-- 📫 How to reach me bhagvatvpatil9@gmail.com
+- 📫 How to reach me bvgtechnologies@gmail.com
 
 
 <!---
